@@ -66,14 +66,6 @@ Running 1 test using 1 worker
   1 passed
 ```
 
-### O QUE CONSTRUO
-
-- **Arquitectura de automação** em monorepo: camadas, projectos, canais (Web, API, Mobile), ambientes, perfis e autenticação, sem copiar e colar entre projectos.
-- **Um motor de automação** versionado e publicado como pacote, que separa o que é comum (execução, sessões, análise de impacto, relatórios) do que é de cada projecto.
-- **QAOps**: o teste vive na pipeline, corre de noite, escolhe o que executar pelo impacto da mudança e publica os resultados sozinho.
-- **Rastreabilidade** do requisito ao caso de teste, à execução e à evidência.
-- **IA generativa nos testes**, com regras: valida-se, cita-se a fonte e decide quem testa.
-
 ### FERRAMENTAS ACTUAIS
 
 <div>
